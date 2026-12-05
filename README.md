@@ -1,5 +1,7 @@
 # NestGen — LabelProof
 
+> **Superseded.** The landing page and the pilot sign-up API now live in the [LabelProof](https://github.com/aaminashihab/LabelProof) repo (`landing/`, `app/pilot.py`) and are served by one app together with the working checker. This repo is kept for history; the landing copy here still describes the product as a concept and is out of date.
+
 *Verify Before You Print.* AI-assisted bilingual food-label verification for the UAE food market.
 
 This is the MVP website: a single responsive landing page that follows the LabelProof pitch deck
@@ -38,9 +40,8 @@ Footer contact details (`hello@[your-domain]`, LinkedIn, WhatsApp) are placehold
 
 ## What is and isn't real
 
-- The dashboard, packaging and findings are **fictional demonstration data**; there is no live AI
-  verification engine.
-- Features are labelled **Planned**.
+- (Outdated, kept for history.) This repo's page described a concept with fictional data. The working
+  checker now lives in the LabelProof repo; see the note at the top.
 - LabelProof provides preliminary verification support, not regulatory certification.
 
 ## Files
